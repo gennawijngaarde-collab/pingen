@@ -31,6 +31,50 @@ export const frPack: LanguagePack = {
   },
   hubs: [
     {
+      category: 'etsy',
+      localizedTitle: 'Pinterest pour les Vendeurs Etsy',
+      metaTitle: 'Pinterest Marketing pour Boutiques Etsy France - Guide 2026',
+      localizedMetaDescription:
+        'Guide complet pour utiliser Pinterest afin de promouvoir votre boutique Etsy en France et attirer des acheteurs francophones vers vos créations artisanales.',
+      primaryKeyword: 'Pinterest Etsy France',
+      secondaryKeywords: ['marketing Pinterest Etsy', 'vendre sur Etsy', 'artisan Etsy France'],
+      intro:
+        'Découvrez comment les artisans français utilisent Pinterest pour générer du trafic vers leurs boutiques Etsy et augmenter leurs ventes en France, Belgique et Suisse.',
+      sections: [],
+      faqs: [],
+      research: research({
+        secondaryKeywords: [],
+        longTailKeywords: [],
+        commercialKeywords: [],
+        informationalQueries: [],
+        questions: [],
+        competitorPages: [],
+        terminology: '',
+      }),
+    },
+    {
+      category: 'shopify',
+      localizedTitle: 'Pinterest pour les Boutiques Shopify',
+      metaTitle: 'Pinterest Marketing pour E-commerce Shopify France - Guide',
+      localizedMetaDescription:
+        'Stratégies Pinterest pour développer votre boutique Shopify en France : intégration catalogue, épingles produits et acquisition de trafic qualifié.',
+      primaryKeyword: 'Pinterest Shopify France',
+      secondaryKeywords: ['e-commerce Pinterest', 'boutique Shopify', 'vente en ligne France'],
+      intro:
+        'Apprenez à connecter votre boutique Shopify à Pinterest et à créer des épingles qui convertissent les visiteurs français en clients.',
+      sections: [],
+      faqs: [],
+      research: research({
+        secondaryKeywords: [],
+        longTailKeywords: [],
+        commercialKeywords: [],
+        informationalQueries: [],
+        questions: [],
+        competitorPages: [],
+        terminology: '',
+      }),
+    },
+    {
       category: 'business',
       localizedTitle: 'Pinterest pour les Entreprises en Ligne',
       metaTitle: 'Pinterest Marketing pour Entreprises en Ligne - Guide Complet',
@@ -54,6 +98,214 @@ export const frPack: LanguagePack = {
     },
   ],
   articles: [
+    {
+      contentId: 'etsy-pinterest-marketing',
+      localizedTitle: 'Pinterest Marketing pour Vendeurs Etsy France',
+      metaTitle: 'Pinterest pour Boutique Etsy France : Guide Complet 2026',
+      localizedMetaDescription:
+        'Comment utiliser Pinterest pour promouvoir votre boutique Etsy en France : création d\'épingles efficaces, optimisation SEO et stratégies pour attirer des acheteurs francophones.',
+      intro:
+        'Pinterest est l\'un des canaux les plus efficaces pour les artisans français sur Etsy afin d\'attirer des acheteurs qualifiés sans publicité payante. Contrairement à Instagram où vos publications disparaissent rapidement, les épingles Pinterest continuent de générer du trafic vers vos créations pendant des mois. Ce guide vous montre comment créer des épingles optimisées pour le marché français, respecter les spécificités d\'Etsy.fr et automatiser votre présence sur Pinterest.',
+      sections: [
+        {
+          id: 'marche-francais',
+          heading: 'Particularités du marché Etsy français',
+          paragraphs: [
+            'Le marché Etsy en France a ses propres codes et attentes. Les acheteurs français sur Pinterest recherchent "bijoux fait main France", "déco artisanale française" ou "cadeau personnalisé". L\'orthographe compte : "fait main" plutôt que "faitmain", "bijoux" au pluriel même pour un seul article. Ces détails améliorent votre référencement sur Pinterest France.',
+            'Les acheteurs français privilégient les créateurs locaux pour réduire les délais et frais de livraison. Mettez en avant "Expédition depuis la France" ou "Fait en France" dans vos descriptions d\'épingles. Une boutique basée à Lyon ou à Nantes a un avantage sur une boutique américaine pour les recherches Pinterest en français.',
+            'La TVA est incluse dans vos prix Etsy pour les acheteurs européens. Vos épingles doivent afficher le prix TTC que l\'acheteur français paiera réellement, pas un prix HT américain. Pinterest France affiche les prix en euros, donc assurez-vous que votre boutique Etsy affiche EUR comme devise principale.',
+          ],
+        },
+        {
+          id: 'mots-cles-francais',
+          heading: 'Mots-clés Pinterest pour le marché français',
+          paragraphs: [
+            'Les recherches françaises sur Pinterest sont différentes des recherches anglaises. "Cadeau fête des mères" pic en avril-mai, pas en mars comme au UK. "Cadeau Noël" commence en octobre, avec des recherches pour "idée cadeau homme", "cadeau femme original" ou "cadeau pas cher". Adaptez votre calendrier de publication à ces périodes.',
+            'Les termes artisanaux français ont leur propre vocabulaire : "fait main" plutôt que "handmade", "personnalisé" ou "sur mesure" plutôt que "custom". Pour les bijoux, utilisez "boucles d\'oreilles" (pas "boucle d\'oreille" au singulier même pour une paire), "collier", "bracelet". Pour la déco, "coussin", "affiche", "bougie parfumée".',
+            'Les recherches lifestyle incluent "déco bohème", "style scandinave", "minimaliste", "industriel". Pour les cadeaux : "cadeau maîtresse", "cadeau crémaillère", "cadeau naissance personnalisé", "cadeau anniversaire femme 30 ans". Ces phrases longues sont des opportunités en or pour les créateurs de niche.',
+          ],
+        },
+        {
+          id: 'photos-epingles',
+          heading: 'Créer des épingles qui parlent aux Français',
+          paragraphs: [
+            'Vos photos d\'épingles doivent correspondre à l\'esthétique française. Les intérieurs français privilégient souvent des couleurs douces, du linge naturel, des matériaux authentiques. Une bougie artisanale photographiée sur du lin beige avec de la lumière naturelle performera mieux qu\'un fond criard avec trop de filtres.',
+            'Montrez vos créations en situation réelle : un coussin sur un canapé parisien, des boucles d\'oreilles portées par une vraie personne, une affiche dans un salon. Les acheteurs français veulent visualiser l\'objet chez eux. Une photo catalogue sur fond blanc est acceptable, mais une photo lifestyle génère plus de clics.',
+            'Le texte sur l\'image doit être lisible et en français correct. Évitez les anglicismes inutiles. "Fait main en France" plutôt que "Handmade in France". "Livraison rapide" plutôt que "Fast shipping". "Personnalisable" plutôt que "Customizable". Votre public cible est francophone.',
+          ],
+        },
+        {
+          id: 'titres-descriptions',
+          heading: 'Rédiger des titres et descriptions optimisés',
+          paragraphs: [
+            'Votre titre d\'épingle doit commencer par le mot-clé principal. Pour des boucles d\'oreilles : "Boucles d\'oreilles argent pendantes, cadeau femme élégant". Pour un coussin : "Coussin lin naturel 45x45, déco bohème salon". Pinterest lit les premiers mots en priorité, donc placez l\'essentiel au début.',
+            'La description doit développer en phrases complètes. Mentionnez le matériau ("argent 925", "lin lavé", "bois de hêtre"), la fabrication ("fait main en Bretagne", "cousu en France"), et l\'usage ("parfait pour un cadeau d\'anniversaire", "idéal pour un salon scandinave"). Restez factuel et utile.',
+            'Incluez le délai de création si pertinent : "Fabriqué sur commande, expédition sous 5 jours ouvrés". Les acheteurs français apprécient la transparence sur les délais. Si votre article est en stock et part en 48h, dites-le. C\'est un avantage concurrentiel face aux boutiques américaines avec 2-3 semaines de livraison.',
+          ],
+        },
+        {
+          id: 'tableaux-pinterest',
+          heading: 'Organiser vos tableaux Pinterest',
+          paragraphs: [
+            'Créez des tableaux avec des noms que les acheteurs recherchent. "Bijoux fait main argent", "Déco bohème salon", "Cadeaux personnalisés naissance". Évitez "Ma collection" ou "Mes créations" qui ne correspondent à aucune recherche. Pinterest utilise les noms de tableaux pour le référencement.',
+            'Un tableau par famille de produits suffit au départ. Si vous vendez des bijoux, un tableau "Boucles d\'oreilles fait main" et un tableau "Colliers argent" sont plus efficaces que dix tableaux vides. Remplissez-les avec vos créations avant de multiplier les catégories.',
+            'La description du tableau doit résumer votre offre en 1-2 phrases. "Boucles d\'oreilles en argent 925 faites main en France, parfaites pour un cadeau femme élégant. Expédition rapide depuis Lyon." Cette description aide Pinterest à comprendre le contenu du tableau.',
+          ],
+        },
+        {
+          id: 'calendrier-publication',
+          heading: 'Calendrier de publication pour le marché français',
+          paragraphs: [
+            'Les occasions françaises ont leurs propres dates. Fête des Mères en mai, pas en mars. Saint-Valentin mi-février. Rentrée scolaire septembre (opportunité pour papeterie, organisation). Noël d\'octobre à mi-décembre. Publiez vos épingles saisonnières 6-8 semaines avant la date, pas la veille.',
+            'Pour les cadeaux d\'anniversaire, mariage, naissance, le trafic est constant toute l\'année. 2-3 nouvelles épingles par semaine suffisent pour une petite boutique. Mieux vaut 3 épingles bien faites avec photos originales qu\'un flood quotidien de variations mineures qui ressemblent à du spam.',
+            'Testez vos épingles pendant 3-4 semaines avant de juger. Pinterest met du temps à indexer et distribuer le contenu. Si une épingle génère des clics après un mois, c\'est un bon signe. Si elle reste invisible, changez le titre ou l\'image. Ne changez qu\'un élément à la fois pour identifier ce qui fonctionne.',
+          ],
+        },
+        {
+          id: 'erreurs-eviter',
+          heading: 'Erreurs courantes des vendeurs Etsy français',
+          paragraphs: [
+            'L\'erreur n°1 : pointer vers la page d\'accueil de votre boutique plutôt que vers l\'article précis. L\'acheteur doit chercher lui-même le produit de l\'épingle, beaucoup abandonnent. Chaque épingle doit mener directement à la fiche produit Etsy correspondante.',
+            'Erreur n°2 : mélanger français et anglais. "Handmade earrings fait main" dans le même titre confond Pinterest et les acheteurs. Choisissez une langue et restez cohérent. Pour le marché français, écrivez 100% en français.',
+            'Erreur n°3 : copier le calendrier américain. Les "back to school" américains en août ne correspondent pas à la rentrée française en septembre. Thanksgiving n\'est pas une occasion d\'achat en France. Adaptez votre contenu aux fêtes et saisons françaises.',
+          ],
+        },
+      ],
+      sources: [
+        { title: 'Centre d\'aide Etsy France', url: 'https://help.etsy.com/hc/fr-fr' },
+        { title: 'Pinterest Business France', url: 'https://business.pinterest.com/fr/' },
+      ],
+      faqs: [
+        {
+          question: 'Peut-on revendiquer sa boutique Etsy sur Pinterest ?',
+          answer:
+            'Non, Etsy.com et etsy.fr ne peuvent pas être revendiqués comme votre domaine sur Pinterest car vous ne contrôlez pas le domaine Etsy. Vous pouvez ajouter le lien de votre boutique dans votre profil Pinterest, mais sans revendication officielle. Si vous avez aussi votre propre site web, revendiquez ce domaine à la place.',
+        },
+        {
+          question: 'Faut-il traduire ses épingles en plusieurs langues ?',
+          answer:
+            'Non, créez des épingles séparées pour chaque langue. Une épingle en français cible les acheteurs français, une en anglais cible les anglophones. Ne mélangez pas les langues dans une même épingle. Si vous vendez en France, Belgique et Suisse, le français suffit pour ces trois marchés.',
+        },
+        {
+          question: 'Combien d\'épingles faut-il publier par semaine ?',
+          answer:
+            'Pour une petite boutique Etsy, 2-3 nouvelles épingles originales par semaine sont suffisantes. Privilégiez la qualité : photos professionnelles, titres optimisés, descriptions complètes. Mieux vaut 3 épingles efficaces qu\'un flood quotidien de copies qui paraît spam.',
+        },
+      ],
+      research: research({
+        secondaryKeywords: [],
+        longTailKeywords: [],
+        commercialKeywords: [],
+        informationalQueries: [],
+        questions: [],
+        competitorPages: [],
+        terminology: '',
+      }),
+    },
+    {
+      contentId: 'shopify-pinterest-marketing',
+      localizedTitle: 'Pinterest Marketing pour Boutiques Shopify France',
+      metaTitle: 'Pinterest pour E-commerce Shopify France : Guide 2026',
+      localizedMetaDescription:
+        'Connectez votre boutique Shopify à Pinterest, créez des épingles produits et générez du trafic qualifié vers votre e-commerce en France avec ce guide complet.',
+      intro:
+        'Pinterest est un canal d\'acquisition puissant pour les boutiques Shopify françaises. En connectant votre catalogue produit et en créant des épingles lifestyle, vous touchez des acheteurs en phase de recherche active. Ce guide couvre l\'intégration officielle Shopify-Pinterest, la création d\'épingles qui convertissent, et l\'utilisation de GenX pour automatiser votre stratégie Pinterest.',
+      sections: [
+        {
+          id: 'integration-shopify',
+          heading: 'Installer l\'application Pinterest officielle sur Shopify',
+          paragraphs: [
+            'L\'application Pinterest pour Shopify revendique automatiquement votre domaine, installe le pixel Pinterest et synchronise votre catalogue produit. Cette intégration crée des épingles produits avec prix, disponibilité et lien direct vers chaque fiche. C\'est la base technique avant de créer du contenu marketing.',
+            'Utilisez votre nom de domaine personnalisé (exemple.fr) plutôt que le sous-domaine Shopify (exemple.myshopify.com) pour la revendication. Le domaine que vos clients voient sur leurs factures et emails doit être celui revendiqué sur Pinterest. Un domaine propre est plus professionnel et inspire confiance.',
+            'L\'installation prend 10-15 minutes : Shopify App Store > Pinterest > Installer > Connexion compte Pinterest Business > Accepter les autorisations. Shopify envoie automatiquement votre catalogue à Pinterest chaque nuit. Les modifications de produits (prix, stock, photos) se synchronisent sous 24h.',
+          ],
+        },
+        {
+          id: 'epingles-catalogue',
+          heading: 'Épingles catalogue vs épingles créatives',
+          paragraphs: [
+            'L\'application Shopify crée des épingles catalogue depuis vos fiches produits : photo principale, titre, prix, bouton "Acheter". Ces épingles fonctionnent pour les recherches directes type "robe noire midi" ou "lampe suspendue laiton". Elles montrent votre inventaire disponible avec prix et stock à jour.',
+            'Les épingles créatives sont des visuels lifestyle que vous créez manuellement : un canapé dans un salon décoré, une tenue complète portée, une table dressée. Ces épingles ciblent les recherches d\'inspiration type "déco salon scandinave" ou "idée tenue mariage". Elles n\'affichent pas le prix et mènent vers une page de destination.',
+            'Vous avez besoin des deux. Les épingles catalogue couvrent votre inventaire, les épingles créatives couvrent les intentions de recherche lifestyle. Une boutique de déco crée des épingles lifestyle montrant plusieurs produits en situation, puis des épingles catalogue pour chaque article individuel.',
+          ],
+        },
+        {
+          id: 'photos-produits',
+          heading: 'Optimiser vos photos produits pour Pinterest',
+          paragraphs: [
+            'Pinterest favorise le format vertical 2:3 (1000x1500px). Vos photos produits Shopify en format carré (1:1) fonctionnent, mais le vertical occupe plus d\'espace dans le feed et attire plus l\'œil. Ajoutez des photos verticales à vos fiches produits pour améliorer la performance Pinterest.',
+            'Le fond blanc pur est acceptable pour les produits tech ou accessoires, mais un contexte lifestyle génère plus d\'engagement. Une lampe photographiée sur fond blanc vs sur une table de chevet dans une vraie chambre : la seconde version obtient plus de clics car l\'acheteur visualise l\'objet chez lui.',
+            'Évitez les logos et watermarks massifs sur vos images. Un petit logo discret en bas est acceptable, mais ne couvrez pas 20% de l\'image avec votre marque. Pinterest peut réduire la portée des images trop marquées. L\'acheteur veut voir le produit, pas votre branding.',
+          ],
+        },
+        {
+          id: 'descriptions-seo',
+          heading: 'Rédiger des descriptions produits optimisées Pinterest',
+          paragraphs: [
+            'Pinterest lit les 500 premiers caractères de vos descriptions produits Shopify pour indexer le contenu. Commencez par le mot-clé principal : "Robe midi noire en lin, parfaite pour l\'été". Puis développez : matière, coupe, occasion, entretien. Rédigez pour les humains tout en incluant les mots-clés naturellement.',
+            'Mentionnez les spécificités qui rassurent l\'acheteur français : "Fabriqué en France", "Livraison gratuite dès 50€", "Retours sous 30 jours", "Paiement sécurisé". Ces éléments n\'apparaissent pas sur Pinterest mais influencent le taux de conversion après le clic.',
+            'Pour les tailles et mesures, utilisez le système métrique européen. "Hauteur 180cm, diamètre 40cm" plutôt que les inches américaines. Poids en kg, dimensions en cm. Vos acheteurs Pinterest France ne convertissent pas mentalement les mesures US.',
+          ],
+        },
+        {
+          id: 'prix-promotions',
+          heading: 'Affichage des prix et promotions',
+          paragraphs: [
+            'Pinterest affiche les prix en euros (€) pour le marché français. Shopify synchronise automatiquement les prix TTC que vous configurez. Si vous pratiquez des prix TTC différents selon le pays, le prix affiché sera celui configuré pour la zone France.',
+            'Les promotions actives dans Shopify s\'affichent sur vos épingles produits : "29€ 19€" avec le prix barré. Cela attire l\'œil dans les résultats de recherche. Évitez les promotions permanentes artificielles ("Toujours -50%") qui perdent en crédibilité. Réservez les promos aux vraies opérations saisonnières.',
+            'Pour les produits en rupture de stock, Pinterest retire automatiquement l\'épingle catalogue ou masque le bouton "Acheter". Votre trafic Pinterest ne pointe pas vers des pages "Rupture de stock". Gardez votre inventaire Shopify à jour pour éviter les opportunités manquées.',
+          ],
+        },
+        {
+          id: 'trafic-conversion',
+          heading: 'Mesurer le trafic Pinterest dans Shopify',
+          paragraphs: [
+            'Dans Shopify Analytics > Rapports > Acquisition, Pinterest apparaît comme source de trafic. Regardez les visites, le taux de rebond et surtout les conversions attribuées. Un bon trafic Pinterest a un taux de rebond <60% et génère des commandes, pas seulement des visites.',
+            'Le pixel Pinterest (installé automatiquement) suit les événements : page vue, ajout au panier, début paiement, achat. Ces données alimentent l\'analyse d\'audience dans votre compte Pinterest Business. Même sans publicités payantes, ces métriques montrent quels produits intéressent votre audience.',
+            'Comparez le comportement du trafic Pinterest vs autres sources. Si Pinterest génère un panier moyen plus élevé ou un taux de conversion supérieur, c\'est un signal pour investir davantage dans ce canal. Si le taux de rebond est élevé, vos épingles attirent peut-être la mauvaise audience ou promettent quelque chose que la page produit ne tient pas.',
+          ],
+        },
+        {
+          id: 'erreurs-boutiques',
+          heading: 'Erreurs fréquentes des boutiques Shopify',
+          paragraphs: [
+            'Erreur n°1 : ne créer que des épingles catalogue automatiques sans épingles lifestyle. Les épingles produits sur fond blanc couvrent les recherches directes, mais vous manquez toutes les recherches d\'inspiration ("déco chambre", "idée cadeau", "style bohème"). Créez du contenu lifestyle manuel.',
+            'Erreur n°2 : pointer toutes les épingles vers la page d\'accueil. Chaque épingle doit mener vers la page produit ou collection pertinente. Une épingle "Robe été" qui ouvre l\'accueil force l\'acheteur à chercher, beaucoup abandonnent. Lien direct = meilleure conversion.',
+            'Erreur n°3 : ignorer les descriptions produits Shopify. Pinterest lit vos descriptions pour comprendre le produit. Une description vide ou "À venir" ne donne aucun signal SEO à Pinterest. Rédigez des descriptions complètes même si vous pensez que l\'image suffit.',
+          ],
+        },
+      ],
+      sources: [
+        { title: 'App Pinterest pour Shopify', url: 'https://apps.shopify.com/pinterest' },
+        { title: 'Centre d\'aide Pinterest Business', url: 'https://help.pinterest.com/fr/business' },
+      ],
+      faqs: [
+        {
+          question: 'L\'application Pinterest est-elle gratuite ?',
+          answer:
+            'Oui, l\'application officielle Pinterest pour Shopify est gratuite. Elle revendique votre domaine, installe le pixel et synchronise votre catalogue sans frais. Les publicités Pinterest sont en option et facturées séparément si vous choisissez d\'en faire.',
+        },
+        {
+          question: 'Mes produits apparaissent-ils automatiquement sur Pinterest ?',
+          answer:
+            'L\'application crée des épingles catalogue depuis vos produits Shopify, mais elles ne sont pas instantanément découvrables. Pinterest indexe progressivement votre catalogue. Créez aussi des épingles lifestyle manuelles pour accélérer votre visibilité et cibler les recherches d\'inspiration.',
+        },
+        {
+          question: 'Puis-je utiliser Pinterest sans publicité ?',
+          answer:
+            'Absolument. L\'intégration Shopify et les épingles organiques fonctionnent sans budget publicitaire. Beaucoup de boutiques génèrent du trafic significatif avec seulement des épingles gratuites. Les publicités sont une option pour accélérer, pas une obligation.',
+        },
+      ],
+      research: research({
+        secondaryKeywords: [],
+        longTailKeywords: [],
+        commercialKeywords: [],
+        informationalQueries: [],
+        questions: [],
+        competitorPages: [],
+        terminology: '',
+      }),
+    },
     {
       contentId: 'amazon-affiliates-pinterest-marketing',
       localizedTitle: 'Pinterest Marketing pour l\'Affiliation Amazon',
