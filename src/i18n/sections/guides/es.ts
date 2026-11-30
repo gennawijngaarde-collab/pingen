@@ -172,8 +172,8 @@ export const esPack: LanguagePack = {
         },
       ],
       sources: [
-        { title: 'Centro de ayuda Etsy España', url: 'https://help.etsy.com/hc/es-es' },
-        { title: 'Pinterest Business en español', url: 'https://business.pinterest.com/es/' },
+        { label: 'Centro de ayuda Etsy España', url: 'https://help.etsy.com/hc/es-es' },
+        { label: 'Pinterest Business en español', url: 'https://business.pinterest.com/es/' },
       ],
       faqs: [
         {
@@ -276,8 +276,8 @@ export const esPack: LanguagePack = {
         },
       ],
       sources: [
-        { title: 'App Pinterest para Shopify', url: 'https://apps.shopify.com/pinterest' },
-        { title: 'Centro de ayuda Pinterest Business', url: 'https://help.pinterest.com/es/business' },
+        { label: 'App Pinterest para Shopify', url: 'https://apps.shopify.com/pinterest' },
+        { label: 'Centro de ayuda Pinterest Business', url: 'https://help.pinterest.com/es/business' },
       ],
       faqs: [
         {

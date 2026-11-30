@@ -170,8 +170,8 @@ export const nlPack: LanguagePack = {
         },
       ],
       sources: [
-        { title: 'Etsy Help Nederland', url: 'https://help.etsy.com/hc/nl' },
-        { title: 'Pinterest Business Nederland', url: 'https://business.pinterest.com/nl/' },
+        { label: 'Etsy Help Nederland', url: 'https://help.etsy.com/hc/nl' },
+        { label: 'Pinterest Business Nederland', url: 'https://business.pinterest.com/nl/' },
       ],
       faqs: [
         {
@@ -274,8 +274,8 @@ export const nlPack: LanguagePack = {
         },
       ],
       sources: [
-        { title: 'Pinterest App voor Shopify', url: 'https://apps.shopify.com/pinterest' },
-        { title: 'Pinterest Business Help', url: 'https://help.pinterest.com/nl/business' },
+        { label: 'Pinterest App voor Shopify', url: 'https://apps.shopify.com/pinterest' },
+        { label: 'Pinterest Business Help', url: 'https://help.pinterest.com/nl/business' },
       ],
       faqs: [
         {
