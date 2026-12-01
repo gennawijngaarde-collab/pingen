@@ -31,6 +31,50 @@ export const esPack: LanguagePack = {
   },
   hubs: [
     {
+      category: 'etsy',
+      localizedTitle: 'Pinterest para Vendedores de Etsy',
+      metaTitle: 'Marketing en Pinterest para Tiendas Etsy - Guía 2026',
+      localizedMetaDescription:
+        'Guía completa para usar Pinterest para promover tu tienda Etsy en España y Latinoamérica: estrategias, optimización SEO y atracción de compradores.',
+      primaryKeyword: 'Pinterest Etsy España',
+      secondaryKeywords: ['marketing Pinterest Etsy', 'vender en Etsy', 'artesanía Etsy'],
+      intro:
+        'Descubre cómo los artesanos hispanohablantes usan Pinterest para generar tráfico a sus tiendas Etsy y aumentar ventas en España y América Latina.',
+      sections: [],
+      faqs: [],
+      research: research({
+        secondaryKeywords: [],
+        longTailKeywords: [],
+        commercialKeywords: [],
+        informationalQueries: [],
+        questions: [],
+        competitorPages: [],
+        terminology: '',
+      }),
+    },
+    {
+      category: 'shopify',
+      localizedTitle: 'Pinterest para Tiendas Shopify',
+      metaTitle: 'Pinterest para E-commerce Shopify España - Guía Completa',
+      localizedMetaDescription:
+        'Estrategias Pinterest para hacer crecer tu tienda Shopify: integración de catálogo, pines de productos y adquisición de tráfico cualificado.',
+      primaryKeyword: 'Pinterest Shopify España',
+      secondaryKeywords: ['e-commerce Pinterest', 'tienda Shopify', 'venta online'],
+      intro:
+        'Aprende a conectar tu tienda Shopify con Pinterest y crear pines que convierten visitantes en clientes en mercados hispanohablantes.',
+      sections: [],
+      faqs: [],
+      research: research({
+        secondaryKeywords: [],
+        longTailKeywords: [],
+        commercialKeywords: [],
+        informationalQueries: [],
+        questions: [],
+        competitorPages: [],
+        terminology: '',
+      }),
+    },
+    {
       category: 'business',
       localizedTitle: 'Pinterest para Negocios Online',
       metaTitle: 'Marketing en Pinterest para Negocios Online - Guía Completa',
@@ -54,6 +98,214 @@ export const esPack: LanguagePack = {
     },
   ],
   articles: [
+    {
+      contentId: 'etsy-pinterest-marketing',
+      localizedTitle: 'Marketing en Pinterest para Vendedores de Etsy',
+      metaTitle: 'Pinterest para Tiendas Etsy España y LATAM - Guía 2026',
+      localizedMetaDescription:
+        'Cómo usar Pinterest para promover tu tienda Etsy en España y Latinoamérica: creación de pines efectivos, optimización SEO y estrategias para atraer compradores hispanohablantes.',
+      intro:
+        'Pinterest es un canal poderoso para artesanos hispanohablantes en Etsy que buscan atraer compradores sin inversión publicitaria. A diferencia de Instagram donde tus publicaciones desaparecen rápido, los pines de Pinterest siguen generando tráfico durante meses. Esta guía cubre las particularidades del mercado español y latinoamericano, cómo crear pines optimizados y automatizar tu presencia en Pinterest.',
+      sections: [
+        {
+          id: 'mercado-hispano',
+          heading: 'Particularidades del mercado Etsy hispanohablante',
+          paragraphs: [
+            'El mercado Etsy en español abarca dos realidades diferentes: España con euros y envíos dentro de la UE, y Latinoamérica con múltiples monedas (pesos mexicanos, pesos colombianos, dólares) y costos de envío internacional variables. Los compradores en Pinterest España buscan "joyería artesanal", "regalo personalizado" o "decoración hecha a mano". En México buscan "artesanías mexicanas", en Colombia "regalos personalizados Bogotá".',
+            'Los tiempos de envío son cruciales. Un comprador español espera recibir su pedido en 3-5 días si compra dentro de España, máximo 10 días desde otro país europeo. Los compradores latinoamericanos están acostumbrados a 2-4 semanas para envíos internacionales, pero prefieren vendedores locales cuando es posible. Especifica claramente tu ubicación y tiempos de envío en tus descripciones de pines.',
+            'Las ocasiones de compra varían por país. Día de las Madres en México es mayo, en España también mayo, pero en Argentina es octubre. Día de Muertos en México (noviembre) es una oportunidad enorme que no existe en España. Reyes Magos (6 enero) es más importante en España que en muchos países latinoamericanos. Adapta tu calendario de contenido al mercado específico que atacas.',
+          ],
+        },
+        {
+          id: 'palabras-clave',
+          heading: 'Palabras clave Pinterest para hispanohablantes',
+          paragraphs: [
+            'Las búsquedas en español tienen sus propias variaciones regionales. "Aretes" en México vs "pendientes" en España vs "aros" en Argentina. "Collar" es universal pero "gargantilla" es más común en España. Para decoración: "cojín" en España, "almohadón" en Argentina, "cojín decorativo" funciona para todos. Investiga qué término usa tu mercado principal.',
+            'Los términos de regalo son oportunidades de oro: "regalo para mamá", "regalo de cumpleaños mujer", "regalo personalizado pareja", "detalle boda", "regalo profesora". En Latinoamérica "obsequio" también se usa. Para bodas: "detalles boda", "recuerdos boda", "souvenirs boda" (Argentina/Uruguay). Cada variante es una oportunidad de pin diferente.',
+            'Las búsquedas estacionales en español: "decoración navideña", "adornos navidad", "regalo reyes", "regalo san valentín", "regalo día del padre" (junio en muchos países), "vuelta al cole" (septiembre), "decoración halloween" (creciendo en popularidad). Las fechas comerciales como Black Friday y Cyber Monday ahora son importantes en España y LATAM.',
+          ],
+        },
+        {
+          id: 'fotos-pines',
+          heading: 'Crear pines que conecten con tu audiencia',
+          paragraphs: [
+            'Tus fotos deben reflejar la estética de tu mercado. Los interiores españoles tienden a colores tierra, luz mediterránea, estilo rústico o minimalista nórdico. Los interiores mexicanos pueden incluir colores vibrantes, artesanía tradicional, estilo colonial. Los interiores argentinos suelen ser más europeos. Fotografía tus productos en contextos que tu audiencia reconozca.',
+            'Muestra tus creaciones en uso real: un cojín en un sofá real, joyas puestas por una persona, una taza en manos de alguien desayunando. Los compradores hispanohablantes quieren visualizar el objeto en su vida diaria. Una foto de catálogo sobre fondo blanco funciona, pero una foto lifestyle genera más clics y engagement.',
+            'El texto sobre la imagen debe ser en español perfecto. Evita traducciones literales del inglés que suenan raras. "Hecho a mano en España" no "Handmade en España". "Envío rápido" no "Fast shipping". "Personalizable" o "Se puede personalizar" no "Customizable". Tu audiencia aprecia el español bien escrito sin anglicismos innecesarios.',
+          ],
+        },
+        {
+          id: 'titulos-descripciones',
+          heading: 'Escribir títulos y descripciones que conviertan',
+          paragraphs: [
+            'Tu título debe empezar con la palabra clave principal. Para pendientes: "Pendientes plata largos, regalo mujer elegante". Para un cojín: "Cojín lino natural 45x45, decoración boho". Pinterest lee las primeras palabras con prioridad, así que coloca lo esencial al inicio. Mantén el título claro y directo.',
+            'La descripción debe desarrollar en oraciones completas. Menciona el material ("plata 925", "lino lavado", "madera de nogal"), la fabricación ("hecho a mano en Barcelona", "artesanía mexicana auténtica"), y el uso ("perfecto para regalo de cumpleaños", "ideal para sala estilo escandinavo"). Sé factual y útil, no poético.',
+            'Si vendes desde España a Europa, menciona "envío desde España, llegada 3-5 días" porque es una ventaja frente a tiendas americanas. Si vendes desde México a Latinoamérica, "envío desde México" atrae compradores locales. Si haces envíos internacionales desde España a LATAM, sé honesto con los plazos: "envío internacional, 15-20 días hábiles".',
+          ],
+        },
+        {
+          id: 'tableros-pinterest',
+          heading: 'Organizar tus tableros de Pinterest',
+          paragraphs: [
+            'Crea tableros con nombres que la gente busca. "Joyería artesanal plata", "Decoración boho salón", "Regalos personalizados bebé". Evita "Mi colección" o "Mis creaciones" que no corresponden a ninguna búsqueda. Pinterest usa los nombres de tableros para posicionamiento SEO, aprovéchalos estratégicamente.',
+            'Un tablero por familia de productos es suficiente al inicio. Si vendes joyas, un tablero "Pendientes plata" y otro "Collares hechos a mano" son más efectivos que diez tableros vacíos. Llénalos con tus creaciones antes de multiplicar categorías sin contenido suficiente.',
+            'La descripción del tablero debe resumir tu oferta en 1-2 frases. "Pendientes de plata 925 hechos a mano en España, perfectos para regalo de mujer elegante. Envío rápido dentro de Europa." Esta descripción ayuda a Pinterest a entender y categorizar el contenido del tablero.',
+          ],
+        },
+        {
+          id: 'calendario-publicacion',
+          heading: 'Calendario de publicación para mercados hispanos',
+          paragraphs: [
+            'Las fechas comerciales varían entre España y LATAM. Día de la Madre en mayo (España, México, Colombia), en octubre (Argentina). San Valentín 14 febrero (universal). Día del Padre en junio (mayoría de países). Navidad y Reyes son grandes en España, Navidad predomina en LATAM. Día de Muertos (México) es enorme para ciertos productos. Publica contenido estacional 6-8 semanas antes.',
+            'Para regalos de cumpleaños, bodas, nacimientos, el tráfico es constante todo el año. 2-3 pines nuevos por semana son suficientes para una tienda pequeña. Mejor 3 pines bien hechos con fotos originales que un bombardeo diario de variaciones menores que parecen spam y cansan a tu audiencia.',
+            'Dale tiempo a tus pines, 3-4 semanas antes de juzgar rendimiento. Pinterest tarda en indexar y distribuir contenido. Si un pin genera clics después de un mes, es buena señal. Si permanece invisible, cambia el título o la imagen. Cambia solo un elemento a la vez para identificar qué funciona y qué no.',
+          ],
+        },
+        {
+          id: 'errores-comunes',
+          heading: 'Errores comunes de vendedores Etsy hispanohablantes',
+          paragraphs: [
+            'Error #1: apuntar hacia la página principal de tu tienda en vez del artículo específico. El comprador tiene que buscar él mismo el producto del pin, muchos abandonan frustrados. Cada pin debe llevar directamente a la ficha del producto Etsy correspondiente, no a tu homepage.',
+            'Error #2: mezclar español con inglés. "Handmade earrings hechos a mano" en el mismo título confunde a Pinterest y a los compradores. Elige un idioma y mantén la coherencia. Para el mercado hispanohablante, escribe 100% en español sin anglicismos innecesarios.',
+            'Error #3: copiar el calendario americano sin adaptarlo. El "back to school" americano en agosto no corresponde al calendario español donde las clases empiezan en septiembre. Thanksgiving no es una ocasión de compra en países hispanohablantes. Adapta tu contenido a las fiestas y estaciones de tu mercado objetivo específico.',
+          ],
+        },
+      ],
+      sources: [
+        { label: 'Centro de ayuda Etsy España', url: 'https://help.etsy.com/hc/es-es' },
+        { label: 'Pinterest Business en español', url: 'https://business.pinterest.com/es/' },
+      ],
+      faqs: [
+        {
+          question: '¿Se puede reclamar una tienda Etsy en Pinterest?',
+          answer:
+            'No, Etsy.com no puede ser reclamado como tu dominio en Pinterest porque no controlas el dominio Etsy. Puedes añadir el enlace de tu tienda en tu perfil Pinterest, pero sin reclamación oficial del dominio. Si también tienes tu propio sitio web independiente, reclama ese dominio en su lugar.',
+        },
+        {
+          question: '¿Debo crear pines diferentes para España y Latinoamérica?',
+          answer:
+            'Depende de tu estrategia. Si usas términos universales como "collar plata" o "regalo mujer", un solo pin funciona para todo el mercado hispanohablante. Si atacas términos regionales específicos ("aretes" vs "pendientes", "cojín" vs "almohadón"), crea pines separados con el vocabulario local correcto para cada mercado.',
+        },
+        {
+          question: '¿Cuántos pines debo publicar por semana?',
+          answer:
+            'Para una tienda Etsy pequeña, 2-3 pines nuevos y originales por semana son suficientes. Prioriza la calidad: fotos profesionales, títulos optimizados, descripciones completas en español correcto. Mejor 3 pines efectivos que un flood diario de copias que parece spam y no genera resultados.',
+        },
+      ],
+      research: research({
+        secondaryKeywords: [],
+        longTailKeywords: [],
+        commercialKeywords: [],
+        informationalQueries: [],
+        questions: [],
+        competitorPages: [],
+        terminology: '',
+      }),
+    },
+    {
+      contentId: 'shopify-pinterest-marketing',
+      localizedTitle: 'Marketing en Pinterest para Tiendas Shopify',
+      metaTitle: 'Pinterest para E-commerce Shopify España - Guía 2026',
+      localizedMetaDescription:
+        'Conecta tu tienda Shopify con Pinterest, crea pines de productos y genera tráfico cualificado hacia tu e-commerce en España y Latinoamérica con esta guía completa.',
+      intro:
+        'Pinterest es un canal de adquisición poderoso para tiendas Shopify hispanohablantes. Conectando tu catálogo de productos y creando pines lifestyle, alcanzas compradores en fase activa de búsqueda. Esta guía cubre la integración oficial Shopify-Pinterest, la creación de pines que convierten, y el uso de GenX para automatizar tu estrategia de Pinterest.',
+      sections: [
+        {
+          id: 'integracion-shopify',
+          heading: 'Instalar la aplicación oficial de Pinterest en Shopify',
+          paragraphs: [
+            'La aplicación Pinterest para Shopify reclama automáticamente tu dominio, instala el píxel de Pinterest y sincroniza tu catálogo de productos. Esta integración crea pines de productos con precio, disponibilidad y enlace directo a cada ficha. Es la base técnica antes de crear contenido marketing adicional.',
+            'Usa tu nombre de dominio personalizado (ejemplo.es o ejemplo.mx) en lugar del subdominio Shopify (ejemplo.myshopify.com) para la reclamación. El dominio que tus clientes ven en facturas y emails debe ser el reclamado en Pinterest. Un dominio propio es más profesional e inspira más confianza que un subdominio genérico.',
+            'La instalación toma 10-15 minutos: Shopify App Store > Pinterest > Instalar > Conexión cuenta Pinterest Business > Aceptar permisos. Shopify envía automáticamente tu catálogo a Pinterest cada noche. Las modificaciones de productos (precio, stock, fotos) se sincronizan en menos de 24 horas.',
+          ],
+        },
+        {
+          id: 'pines-catalogo',
+          heading: 'Pines de catálogo vs pines creativos',
+          paragraphs: [
+            'La aplicación Shopify crea pines de catálogo desde tus fichas de producto: foto principal, título, precio, botón "Comprar". Estos pines funcionan para búsquedas directas tipo "vestido negro midi" o "lámpara colgante latón". Muestran tu inventario disponible con precio y stock actualizados automáticamente.',
+            'Los pines creativos son visuales lifestyle que creas manualmente: un sofá en un salón decorado, un outfit completo puesto, una mesa decorada para ocasión especial. Estos pines atacan búsquedas de inspiración tipo "decoración salón escandinavo" o "ideas outfit boda". No muestran precio y llevan a una página de destino específica.',
+            'Necesitas ambos tipos. Los pines de catálogo cubren tu inventario automatizado, los pines creativos cubren las intenciones de búsqueda lifestyle. Una tienda de decoración crea pines lifestyle mostrando varios productos en situación real, luego pines de catálogo para cada artículo individual disponible en stock.',
+          ],
+        },
+        {
+          id: 'fotos-productos',
+          heading: 'Optimizar tus fotos de productos para Pinterest',
+          paragraphs: [
+            'Pinterest favorece el formato vertical 2:3 (1000x1500px). Tus fotos de productos Shopify en formato cuadrado (1:1) funcionan, pero el vertical ocupa más espacio en el feed y atrae más la atención. Añade fotos verticales a tus fichas de producto para mejorar el rendimiento en Pinterest.',
+            'El fondo blanco puro es aceptable para productos tech o accesorios pequeños, pero un contexto lifestyle genera más engagement y clics. Una lámpara fotografiada sobre fondo blanco vs sobre una mesa de noche en un dormitorio real: la segunda versión obtiene más clics porque el comprador visualiza el objeto en su propio espacio.',
+            'Evita logos y marcas de agua masivas en tus imágenes. Un pequeño logo discreto abajo está bien, pero no cubras 20% de la imagen con tu branding. Pinterest puede reducir el alcance de imágenes con marcas muy prominentes. El comprador quiere ver el producto, no tu logo gigante.',
+          ],
+        },
+        {
+          id: 'descripciones-seo',
+          heading: 'Escribir descripciones de productos optimizadas para Pinterest',
+          paragraphs: [
+            'Pinterest lee los primeros 500 caracteres de tus descripciones de productos Shopify para indexar el contenido. Empieza con la palabra clave principal: "Vestido midi negro de lino, perfecto para verano". Luego desarrolla: material, corte, ocasión, cuidados. Redacta para humanos incluyendo palabras clave de forma natural.',
+            'Menciona las especificidades que tranquilizan al comprador hispanohablante: "Fabricado en España", "Envío gratis desde 50€", "Devoluciones 30 días", "Pago seguro". Estos elementos no aparecen en Pinterest pero influyen en la tasa de conversión después del clic hacia tu tienda.',
+            'Para tallas y medidas, usa el sistema métrico europeo. "Altura 180cm, diámetro 40cm" en lugar de pulgadas americanas. Peso en kg, dimensiones en cm. Tus compradores Pinterest España y LATAM no convierten mentalmente las medidas estadounidenses, hazlo tú por ellos.',
+          ],
+        },
+        {
+          id: 'precios-promociones',
+          heading: 'Visualización de precios y promociones',
+          paragraphs: [
+            'Pinterest muestra precios en euros (€) para España o en la moneda local configurada ($ para México, etc.). Shopify sincroniza automáticamente los precios que configuras por mercado. Si practicas precios diferentes según país, el precio mostrado será el configurado para esa zona geográfica.',
+            'Las promociones activas en Shopify se muestran en tus pines de producto: "29€ 19€" con el precio tachado. Esto llama la atención en los resultados de búsqueda. Evita las promociones permanentes artificiales ("Siempre -50%") que pierden credibilidad. Reserva las promos para operaciones estacionales reales (Black Friday, rebajas verano).',
+            'Para productos sin stock, Pinterest retira automáticamente el pin de catálogo o oculta el botón "Comprar". Tu tráfico Pinterest no apunta a páginas "Sin stock" frustrantes. Mantén tu inventario Shopify actualizado para evitar oportunidades perdidas y malas experiencias de usuario.',
+          ],
+        },
+        {
+          id: 'trafico-conversion',
+          heading: 'Medir el tráfico Pinterest en Shopify Analytics',
+          paragraphs: [
+            'En Shopify Analytics > Informes > Adquisición, Pinterest aparece como fuente de tráfico. Mira las visitas, tasa de rebote y sobre todo las conversiones atribuidas. Un buen tráfico Pinterest tiene tasa de rebote <60% y genera pedidos, no solo visitas sin interacción.',
+            'El píxel Pinterest (instalado automáticamente) rastrea eventos: vista de página, añadido a carrito, inicio pago, compra. Estos datos alimentan el análisis de audiencia en tu cuenta Pinterest Business. Incluso sin publicidad pagada, estas métricas muestran qué productos interesan más a tu audiencia orgánica.',
+            'Compara el comportamiento del tráfico Pinterest vs otras fuentes. Si Pinterest genera un carrito medio más elevado o tasa de conversión superior, es señal para invertir más en este canal. Si la tasa de rebote es alta, tus pines quizá atraen la audiencia equivocada o prometen algo que la página de producto no cumple.',
+          ],
+        },
+        {
+          id: 'errores-tiendas',
+          heading: 'Errores frecuentes de tiendas Shopify hispanohablantes',
+          paragraphs: [
+            'Error #1: crear solo pines de catálogo automáticos sin pines lifestyle. Los pines de producto sobre fondo blanco cubren búsquedas directas, pero pierdes todas las búsquedas de inspiración ("decoración dormitorio", "ideas regalo", "estilo boho"). Crea contenido lifestyle manual complementario.',
+            'Error #2: apuntar todos los pines hacia la página de inicio. Cada pin debe llevar a la página de producto o colección pertinente. Un pin "Vestido verano" que abre el homepage obliga al comprador a buscar, muchos abandonan frustrados. Enlace directo = mejor conversión y experiencia.',
+            'Error #3: ignorar las descripciones de productos Shopify. Pinterest lee tus descripciones para entender el producto. Una descripción vacía o "Próximamente" no da ninguna señal SEO a Pinterest. Redacta descripciones completas incluso si piensas que la imagen es suficiente por sí sola.',
+          ],
+        },
+      ],
+      sources: [
+        { label: 'App Pinterest para Shopify', url: 'https://apps.shopify.com/pinterest' },
+        { label: 'Centro de ayuda Pinterest Business', url: 'https://help.pinterest.com/es/business' },
+      ],
+      faqs: [
+        {
+          question: '¿La aplicación Pinterest es gratuita?',
+          answer:
+            'Sí, la aplicación oficial Pinterest para Shopify es gratuita. Reclama tu dominio, instala el píxel y sincroniza tu catálogo sin costo. Las publicidades Pinterest son opcionales y se facturan separadamente solo si eliges activarlas.',
+        },
+        {
+          question: '¿Mis productos aparecen automáticamente en Pinterest?',
+          answer:
+            'La aplicación crea pines de catálogo desde tus productos Shopify, pero no son instantáneamente descubribles. Pinterest indexa progresivamente tu catálogo. Crea también pines lifestyle manualmente para acelerar tu visibilidad y atacar las búsquedas de inspiración más amplias.',
+        },
+        {
+          question: '¿Puedo usar Pinterest sin publicidad?',
+          answer:
+            'Absolutamente. La integración Shopify y los pines orgánicos funcionan sin presupuesto publicitario. Muchas tiendas generan tráfico significativo con solo pines gratuitos bien optimizados. Las publicidades son una opción para acelerar resultados, no una obligación para estar presente.',
+        },
+      ],
+      research: research({
+        secondaryKeywords: [],
+        longTailKeywords: [],
+        commercialKeywords: [],
+        informationalQueries: [],
+        questions: [],
+        competitorPages: [],
+        terminology: '',
+      }),
+    },
     {
       contentId: 'amazon-affiliates-pinterest-marketing',
       localizedTitle: 'Marketing en Pinterest para Afiliados de Amazon',
